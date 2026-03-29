@@ -1,0 +1,12 @@
+[Unit]
+Description=Random Meme Generator
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/player.py
+WorkingDirectory=/home/pi
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
